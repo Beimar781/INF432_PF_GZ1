@@ -1,0 +1,26 @@
+/*
+===============================================================================
+Carga completa del data warehouse: Bronce -> Plata -> Oro
+===============================================================================
+Reconstruye todo en una base vacía ejecutando los scripts en orden.
+
+Requisitos:
+  - Modo SQLCMD activado (SSMS: menú Consulta > Modo SQLCMD), o ejecutar con la
+    herramienta sqlcmd. Abrir este archivo desde la carpeta sql/.
+  - Los archivos de data/processed copiados a C:\sql\dwh_salud\data\
+    (ver README.md, paso 1).
+
+Mientras se agregan las capas, este archivo se va ampliando.
+===============================================================================
+*/
+
+:r 00_base_y_esquemas\01_crear_base.sql
+:r 00_base_y_esquemas\02_control.sql
+:r 00_base_y_esquemas\03_ctl_fuentes.sql
+:r 01_bronze\01_ddl_bronze.sql
+:r 01_bronze\02_proc_load_bronze.sql
+
+EXEC bronze.load_bronze;
+GO
+
+:r 01_bronze\03_validar_bronze.sql
