@@ -1,0 +1,5 @@
+cluster,segmento,accion_sugerida,edad,n_encuentros,costo_total,n_urgencias,n_preventivos,n_vacunas,n_diagnosticos,n_dx_activos,n_categorias,pacientes,% mujeres,% fallecidos
+0,Adultos con poco contacto con el servicio,Captación: chequeo preventivo y recordatorios para volver al control,36.0,12.0,18464.6,1.0,4.0,8.0,4.0,0.0,2.0,634,29.0,13.9
+1,Adultos de uso regular,Tamizaje cardiometabólico preventivo (ver D2),50.0,33.0,79927.8,1.0,9.0,13.0,9.0,1.0,3.0,2055,60.0,3.0
+2,Mayores con enfermedad crónica y uso intensivo,Programa de seguimiento de crónicos; vacunación contra influenza y neumococo,61.0,66.0,196854.7,6.0,10.0,13.5,16.0,3.0,5.0,608,59.0,12.8
+3,Niñez y adolescencia,Campaña de vacunación infantil y control de niño sano,11.0,22.0,25969.2,1.0,10.0,20.0,6.0,0.0,2.0,934,45.0,0.3
