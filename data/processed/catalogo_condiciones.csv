@@ -1,0 +1,296 @@
+descripcion_snomed,tipo_semantico,categoria,campana_sugerida
+Abnormal findings diagnostic imaging heart+coronary circulat (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Acquired coagulation disorder (disorder),disorder,Hematológica,Detección y tratamiento de anemia y trastornos de la sangre
+Acquired immune deficiency syndrome (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Acute ST segment elevation myocardial infarction (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Acute allergic reaction (disorder),disorder,Dermatológica y alérgica,Prevención y atención de alergias y enfermedades de la piel
+Acute bacterial sinusitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Acute bronchitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Acute cholecystitis (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Acute deep venous thrombosis (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Acute infective cystitis (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Acute myeloid leukemia (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Acute non-ST segment elevation myocardial infarction (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Acute pulmonary embolism (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Acute respiratory distress syndrome (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Acute respiratory failure (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Acute viral pharyngitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Adolescent idiopathic scoliosis (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Alcoholism (disorder),disorder,Salud mental y adicciones,Prevención de adicciones y salud mental
+Allergy to Hevea brasiliensis latex protein (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Alveolitis of jaw (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Alzheimer's disease (disorder),disorder,Neurológica,Detección y seguimiento de enfermedades neurológicas
+Anemia (disorder),disorder,Hematológica,Detección y tratamiento de anemia y trastornos de la sangre
+Aortic valve regurgitation (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Aortic valve stenosis (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Appendicitis (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Asthma (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Atopic dermatitis (disorder),disorder,Dermatológica y alérgica,Prevención y atención de alergias y enfermedades de la piel
+Atrial fibrillation (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Awaiting transplantation of bone marrow (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Awaiting transplantation of kidney (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Bacteremia (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Bacterial infectious disease (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Bleeding from anus (disorder),disorder,Digestiva,Educación alimentaria y detección de enfermedades digestivas
+Blighted ovum (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Body mass index 30+ - obesity (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Body mass index 40+ - severely obese (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Bullet wound (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Burn injury (morphologic abnormality),morphologic abnormality,No es enfermedad (hallazgo o situación),No aplica
+Carcinoma in situ of prostate (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Cerebral palsy (disorder),disorder,Neurodesarrollo y congénitas,Detección temprana y atención de condiciones congénitas
+Cerebrovascular accident (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Chiari malformation type II (disorder),disorder,Neurodesarrollo y congénitas,Detección temprana y atención de condiciones congénitas
+Child attention deficit disorder (disorder),disorder,Neurodesarrollo y congénitas,Detección temprana y atención de condiciones congénitas
+Childhood asthma (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Chill (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Chronic congestive heart failure (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Chronic hepatitis C (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Chronic intractable migraine without aura (disorder),disorder,Neurológica,Detección y seguimiento de enfermedades neurológicas
+Chronic kidney disease stage 1 (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Chronic kidney disease stage 2 (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Chronic kidney disease stage 3 (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Chronic kidney disease stage 4 (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Chronic low back pain (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Chronic neck pain (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Chronic obstructive bronchitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Chronic pain (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Chronic paralysis due to lesion of spinal cord (disorder),disorder,Neurológica,Detección y seguimiento de enfermedades neurológicas
+Chronic sinusitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Chronic type B viral hepatitis (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Closed fracture of hip (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Complete miscarriage (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Complication occurring during pregnancy (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Concussion injury of brain (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Concussion with loss of consciousness (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Concussion with no loss of consciousness (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Congenital deformity of foot (disorder),disorder,Neurodesarrollo y congénitas,Detección temprana y atención de condiciones congénitas
+Congenital uterine anomaly (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Contact dermatitis (disorder),disorder,Dermatológica y alérgica,Prevención y atención de alergias y enfermedades de la piel
+Cough (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Cystic fibrosis (disorder),disorder,Neurodesarrollo y congénitas,Detección temprana y atención de condiciones congénitas
+Dental filling lost (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Dependent drug abuse (disorder),disorder,Salud mental y adicciones,Prevención de adicciones y salud mental
+Diabetes mellitus type 2 (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Diarrhea symptom (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Died in hospice (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),disorder,COVID-19,Vacunación y refuerzos COVID-19
+Dislocation of hip joint (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Disorder of kidney due to diabetes mellitus (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Dribbling from mouth (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Dyspnea (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Dystonia (disorder),disorder,Neurológica,Detección y seguimiento de enfermedades neurológicas
+Eclampsia in pregnancy (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Educated to high school level (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+End-stage renal disease (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Epidermal burn of skin (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Epilepsy (disorder),disorder,Neurológica,Detección y seguimiento de enfermedades neurológicas
+Essential hypertension (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Excessive salivation (disorder),disorder,Digestiva,Educación alimentaria y detección de enfermedades digestivas
+Facial laceration (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Familial Alzheimer's disease of early onset (disorder),disorder,Neurológica,Detección y seguimiento de enfermedades neurológicas
+Fatigue (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Febrile neutropenia (disorder),disorder,Hematológica,Detección y tratamiento de anemia y trastornos de la sangre
+Female infertility due to cystic fibrosis (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Fetus with chromosomal abnormality (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Fever (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Fibromyalgia (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Fracture of ankle (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fracture of bone (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fracture of clavicle (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fracture of forearm (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fracture of mandible (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fracture of rib (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fracture of vertebral column with spinal cord injury (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fracture of vertebral column without spinal cord injury (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fracture subluxation of wrist (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Fractured dental filling (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Full thickness burn (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Full-time employment (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Gallbladder calculus (disorder),disorder,Digestiva,Educación alimentaria y detección de enfermedades digestivas
+Gastroesophageal reflux disease (disorder),disorder,Digestiva,Educación alimentaria y detección de enfermedades digestivas
+Gingival disease (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Gingivitis (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Gout,sin_tipo,No es enfermedad (hallazgo o situación),No aplica
+Gunshot wound (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Has a criminal record (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Headache (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Heart failure (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Hemoptysis (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+High risk pregnancy (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+History of allotransplantation of bone marrow (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of amputation of foot (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of aortic valve repair (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of aortic valve replacement (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of appendectomy (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of artificial joint (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of autologous bone marrow transplant (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of coronary artery bypass grafting (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of lower limb amputation (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of myocardial infarction (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of peripheral stem cell transplant (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of renal transplant (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of seizure (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+History of tubal ligation (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Homeless (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Housing unsatisfactory (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Human immunodeficiency virus infection (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Hydrocephalus (disorder),disorder,Neurodesarrollo y congénitas,Detección temprana y atención de condiciones congénitas
+Hyperglycemia (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Hyperlipidemia (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Hypertriglyceridemia (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Hypoxemia (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Idiopathic atrophic hypothyroidism (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Impacted molars (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Infection of tooth (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Infectious mediastinitis (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Injury of anterior cruciate ligament (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Injury of heart (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Injury of kidney (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Injury of knee (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Injury of medial collateral ligament of knee (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Injury of neck (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Injury of tendon of the rotator cuff of shoulder (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Intellectual disability (disorder),disorder,Neurodesarrollo y congénitas,Detección temprana y atención de condiciones congénitas
+Ischemic heart disease (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Joint pain,sin_tipo,No es enfermedad (hallazgo o situación),No aplica
+Kidney transplant failure and rejection (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Laceration - injury (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Laceration of foot (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Laceration of forearm (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Laceration of hand (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Laceration of thigh (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Lack of access to transportation (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Leaking dental filling (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Leukemia  disease (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Limited social contact (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Localized  primary osteoarthritis of the hand (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Loose dental filling (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Loss of taste (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Loss of teeth (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Macular edema and retinopathy due to type 2 diabetes mellitus (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Major depression  single episode (disorder),disorder,Salud mental y adicciones,Prevención de adicciones y salud mental
+Major depressive disorder (disorder),disorder,Salud mental y adicciones,Prevención de adicciones y salud mental
+Malignant neoplasm of breast (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Malignant neoplasm of colon (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Medication review due (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Meningomyelocele (disorder),disorder,Neurodesarrollo y congénitas,Detección temprana y atención de condiciones congénitas
+Metabolic syndrome X (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Metastatic malignant neoplasm to colon (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Metastatic malignant neoplasm to prostate (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Microalbuminuria due to type 2 diabetes mellitus (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Miscarriage in first trimester (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Miscarriage in second trimester (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Misuses drugs (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Mitral valve regurgitation (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Mitral valve stenosis (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Multiple myeloma (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Muscle pain (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Myocardial infarction (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Nasal congestion (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Nausea (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Neoplasm of prostate (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Neuropathy due to type 2 diabetes mellitus (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Non-small cell carcinoma of lung  TNM stage 1 (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Non-small cell lung cancer (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Nonproliferative diabetic retinopathy due to type II diabetes mellitus,sin_tipo,No es enfermedad (hallazgo o situación),No aplica
+Normal pregnancy (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Not in labor force (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Obstructive sleep apnea syndrome (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Only received primary school education (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Opioid abuse,sin_tipo,No es enfermedad (hallazgo o situación),No aplica
+Osteoarthritis of hip (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Osteoarthritis of knee (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Osteoporosis (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Osteoporotic fracture of bone (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Otitis media (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Overdose (disorder),disorder,Salud mental y adicciones,Prevención de adicciones y salud mental
+Overlapping malignant neoplasm of colon (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Pain (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Part-time employment (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Partial thickness burn (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Passive conjunctival congestion (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Past pregnancy history of miscarriage (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Perennial allergic rhinitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Perennial allergic rhinitis with seasonal variation (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Pneumonia (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Polyp of colon (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Poor muscle tone (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Posttraumatic stress disorder (disorder),disorder,Salud mental y adicciones,Prevención de adicciones y salud mental
+Pre-eclampsia (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Prediabetes (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Preinfarction syndrome (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Pressure injury stage II (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Primary dental caries (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Primary fibromyalgia syndrome (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Primary malignant neoplasm of colon (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Primary small cell malignant neoplasm of lung  TNM stage 1 (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Proliferative diabetic retinopathy due to type II diabetes mellitus,sin_tipo,No es enfermedad (hallazgo o situación),No aplica
+Proteinuria due to type 2 diabetes mellitus (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Protracted diarrhea (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Pulmonary emphysema (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Pulmonic valve regurgitation (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Pulmonic valve stenosis (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Pyelonephritis (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Received higher education (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Recurrent rectal polyp (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Recurrent urinary tract infection (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Refugee (person),person,No es enfermedad (hallazgo o situación),No aplica
+Renal dysplasia (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Reports of violence in the environment (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Resorption of alveolar process due to dental trauma (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Respiratory distress (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Retention of urine (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Rheumatoid arthritis (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Risk activity involvement (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Rupture of appendix (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Rupture of patellar tendon (disorder),disorder,Musculoesquelética,Prevención y rehabilitación musculoesquelética
+Seasonal allergic rhinitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Seizure disorder (disorder),disorder,Neurológica,Detección y seguimiento de enfermedades neurológicas
+Sepsis (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Sepsis caused by virus (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Septic shock (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Serving in military service (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Severe anxiety (panic) (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Shock (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Sinusitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Sleep apnea (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Sleep disorder (disorder),disorder,Salud mental y adicciones,Prevención de adicciones y salud mental
+Small cell carcinoma of lung (disorder),disorder,Oncológica y cribado,"Cribado de cáncer (colon, mama, cuello uterino, próstata)"
+Smokes tobacco daily (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Social isolation (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Social migrant (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Sore throat (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Spasticity (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Sprain (morphologic abnormality),morphologic abnormality,No es enfermedad (hallazgo o situación),No aplica
+Sprain of ankle (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Sprain of wrist (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Sputum finding (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Sterilization requested (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Streptococcal sore throat (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Stress (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Suspected disease caused by Severe acute respiratory coronavirus 2 (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Suspected lung cancer (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Suspected prostate cancer (situation),situation,No es enfermedad (hallazgo o situación),No aplica
+Tear of meniscus of knee (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Tongue tie (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Torus mandibularis (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Torus palatinus (disorder),disorder,Salud bucal,Higiene y control odontológico escolar y adulto
+Toxoplasma gondii antibody detected (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Transformed migraine (disorder),disorder,Neurológica,Detección y seguimiento de enfermedades neurológicas
+Transport problem (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Traumatic brain injury (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Traumatic dislocation of temporomandibular joint (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Traumatic injury of spinal cord and/or vertebral column (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Traumatic or nontraumatic brain injury (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos
+Tricuspid valve regurgitation (disorder),disorder,Cardiometabólica y renal,"Detección temprana de hipertensión, diabetes y riesgo cardiovascular"
+Tubal pregnancy (disorder),disorder,Salud materno-infantil,Control prenatal y salud materno-infantil
+Unable to swallow saliva (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Unemployed (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Unhealthy alcohol drinking behavior (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Urinary tract infectious disease (disorder),disorder,Infecciosa,Control de infecciones y vacunación
+Victim of intimate partner abuse (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Viral sinusitis (disorder),disorder,Respiratoria y ORL,Vacunación antigripal y prevención de infecciones respiratorias
+Vomiting symptom (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Wheezing (finding),finding,No es enfermedad (hallazgo o situación),No aplica
+Whiplash injury to neck (disorder),disorder,Traumatismos,Prevención de accidentes y traumatismos

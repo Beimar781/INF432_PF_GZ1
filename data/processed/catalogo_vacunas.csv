@@ -1,0 +1,26 @@
+descripcion_vacuna,enfermedad_objetivo,grupo_objetivo
+COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,COVID-19,Población adulta y de riesgo
+COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,COVID-19,Población adulta y de riesgo
+COVID-19 vaccine  vector-nr  rS-Ad26  PF  0.5 mL,COVID-19,Población adulta y de riesgo
+DTaP,"Difteria, tétanos y tos ferina",Niños y refuerzo en adultos
+HPV  quadrivalent,Virus del papiloma humano,Adolescentes
+Hep A  adult,Hepatitis A,Niños y adultos de riesgo
+Hep A  ped/adol  2 dose,Hepatitis A,Niños y adultos de riesgo
+Hep B  adolescent or pediatric,Hepatitis B,"Recién nacidos, niños y adultos de riesgo"
+Hep B  adult,Hepatitis B,"Recién nacidos, niños y adultos de riesgo"
+Hib (PRP-OMP),Haemophilus influenzae tipo b,Niños pequeños
+IPV,Poliomielitis,Niños
+Influenza  split virus  trivalent  PF,Influenza,"Toda la población, en especial niños y adultos mayores"
+MMR,"Sarampión, rubéola y paperas",Niños
+Pneumococcal conjugate PCV 13,Neumococo,Niños pequeños y adultos mayores
+Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,"Difteria, tétanos y tos ferina",Niños y refuerzo en adultos
+Tdap,"Difteria, tétanos y tos ferina",Niños y refuerzo en adultos
+meningococcal MCV4P,Enfermedad meningocócica,Adolescentes
+meningococcal polysaccharide (groups A  C  Y and W-135) diphtheria toxoid conjugate vaccine (MCV4P),Enfermedad meningocócica,Adolescentes
+pneumococcal conjugate vaccine  13 valent,Neumococo,Niños pequeños y adultos mayores
+pneumococcal polysaccharide vaccine  23 valent,Neumococo,Niños pequeños y adultos mayores
+rotavirus  monovalent,Rotavirus,Lactantes
+tetanus toxoid  reduced diphtheria toxoid  and acellular pertussis vaccine  adsorbed,"Difteria, tétanos y tos ferina",Niños y refuerzo en adultos
+varicella,Varicela,Niños
+zoster vaccine  live,Herpes zóster,Adultos mayores
+zoster vaccine recombinant,Herpes zóster,Adultos mayores
