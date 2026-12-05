@@ -1,0 +1,5 @@
+modelo,lags,estadístico,p_valor,lectura
+ARIMA,12,7.88,0.7943,sin autocorrelación
+ARIMA,24,16.04,0.8867,sin autocorrelación
+Prophet,12,156.63,0.0,queda autocorrelación
+Prophet,24,187.25,0.0,queda autocorrelación

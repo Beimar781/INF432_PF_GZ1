@@ -1,0 +1,7 @@
+modelo,MAE,RMSE,MAPE,evaluacion,serie,detalle
+Referencia,33.67,43.11,2.22,prueba_12m,encuentros_mensuales,
+ARIMA,33.73,41.69,2.21,prueba_12m,encuentros_mensuales,"SARIMA(2, 1, 2)x(0, 1, 1, 12)"
+Prophet,44.13,59.23,2.85,prueba_12m,encuentros_mensuales,
+Referencia,54.33,66.7,3.49,validacion_cruzada,encuentros_mensuales,
+Prophet,86.2,103.77,5.53,validacion_cruzada,encuentros_mensuales,
+ARIMA,128.86,140.78,8.27,validacion_cruzada,encuentros_mensuales,"SARIMA(2, 1, 2)x(0, 1, 1, 12)"
