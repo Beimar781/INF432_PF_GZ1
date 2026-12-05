@@ -1,0 +1,21 @@
+# Entornos y temporales
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.log
+
+# Credenciales y cadenas de conexión: NUNCA subir
+*.pbids
+secrets.*
+credenciales.*
+
+# Datos originales de Synthea (pesan ~3,5 GB y traen datos personales sintéticos)
+data/raw/*
+!data/raw/README.md
+
+# Archivos temporales de Office / Power BI
+~$*
+*.tmp
