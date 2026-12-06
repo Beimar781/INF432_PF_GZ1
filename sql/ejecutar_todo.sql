@@ -24,3 +24,11 @@ EXEC bronze.load_bronze;
 GO
 
 :r 01_bronze\03_validar_bronze.sql
+
+:r 02_silver\01_ddl_silver.sql
+:r 02_silver\02_proc_load_silver.sql
+
+EXEC silver.load_silver;
+GO
+
+:r 02_silver\03_validar_silver.sql
