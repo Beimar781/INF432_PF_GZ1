@@ -32,3 +32,11 @@ EXEC silver.load_silver;
 GO
 
 :r 02_silver\03_validar_silver.sql
+
+:r 03_gold\01_ddl_gold.sql
+:r 03_gold\02_proc_load_gold.sql
+
+EXEC gold.load_gold;
+GO
+
+:r 03_gold\03_validar_gold.sql
