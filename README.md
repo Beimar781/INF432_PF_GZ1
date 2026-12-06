@@ -92,7 +92,7 @@ _(Plata, Oro, minería y Power BI se documentan aquí al terminar cada parte.)_
 
 - [x] Estructura, datos anonimizados y base con esquemas y control
 - [x] Capa Bronce
-- [ ] Capa Plata
+- [x] Capa Plata
 - [ ] Capa Oro
 - [ ] Consultas analíticas
 - [ ] Minería de datos (Prophet, ARIMA y dos algoritmos)
