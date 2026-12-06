@@ -13,7 +13,7 @@ Gestión II/2026
 | Integrante | Registro | Rol |
 |---|---|---|
 | Luis Fernando Buceta Pesoa | 217060021 | Capa Plata (Bronce → Plata) |
-| _(completar)_ | _(completar)_ | _(completar)_ |
+| Miguel Angel Quisbert Aruquipa | 217040871 | Capa oro (Bronce → Plata →oro) |
 | _(completar)_ | _(completar)_ | _(completar)_ |
 
 ## Rubro y organización
