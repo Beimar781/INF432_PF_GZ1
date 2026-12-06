@@ -12,7 +12,7 @@ Gestión II/2026
 
 | Integrante | Registro | Rol |
 |---|---|---|
-| _(completar)_ | _(completar)_ | _(completar)_ |
+| Luis Fernando Buceta Pesoa | 217060021 | Capa Plata (Bronce → Plata) |
 | _(completar)_ | _(completar)_ | _(completar)_ |
 | _(completar)_ | _(completar)_ | _(completar)_ |
 
