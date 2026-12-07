@@ -30,7 +30,7 @@ vacunación por edad, sexo y zona para decidir campañas de salud y mejorar el s
 | D2 | A qué pacientes convocar al tamizaje cardiometabólico | Director médico | Trimestral | Árbol de decisión |
 | D3 | Qué campaña y servicio reforzar para cada tipo de paciente | Gerente de servicios | Semestral | k-means (4 segmentos) |
 
-_(La matriz completa, con KPI y fórmulas, está en el informe técnico: `docs/INF432_PF_GZ1_Informe.pdf`.)_
+_(La matriz completa, con KPI y fórmulas, está en el informe técnico: `docs/INF432_PF_GZ1_Informe.pdf`, sección 2.1. El plan de puesta en marcha, el reentrenamiento y los umbrales de monitoreo están en la sección 9, Tablas 16 y 17.)_
 
 ## Fuentes de datos
 
