@@ -48,7 +48,7 @@ antes de cargar al DW (`data/00_preparar_datos.py`).
 
 ```
 data/        raw (origen), processed (fuentes anonimizadas listas para cargar)
-sql/         00_base_y_esquemas · 01_bronze · 02_silver · 03_gold · 04_consultas · ejecutar_todo.sql
+sql/         00_base_y_esquemas · 01_bronze · 02_silver · 03_gold · 04_consultas · mineria · ejecutar_todo.sql
 mineria/     notebooks de Prophet, ARIMA y los dos algoritmos adicionales
 powerbi/     informe de Power BI (.pbix y .pdf)
 docs/        informe técnico, bitácora ETL, diapositivas y diccionario de datos
