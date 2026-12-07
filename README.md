@@ -12,9 +12,9 @@ Gestión II/2026
 
 | Integrante | Registro | Rol |
 |---|---|---|
+| Beimar Rios Benavides | 217042414 | Estructura, datos anonimizados, base y control, capa Bronce, minería de datos |
 | Luis Fernando Buceta Pesoa | 217060021 | Capa Plata (Bronce → Plata) |
-| Miguel Angel Quisbert Aruquipa | 217040871 | Capa oro (Bronce → Plata →oro) |
-| _(completar)_ | _(completar)_ | _(completar)_ |
+| Miguel Angel Quisbert Aruquipa | 217040871 | Capa Oro (Plata → Oro, modelo en estrella) |
 
 ## Rubro y organización
 
@@ -26,11 +26,11 @@ vacunación por edad, sexo y zona para decidir campañas de salud y mejorar el s
 
 | N.º | Decisión | Decisor | Frecuencia | Técnica |
 |---|---|---|---|---|
-| D1 | Cuántas dosis y personal destinar a campañas de vacunación cada mes | Jefe de inmunizaciones | Mensual | Prophet y ARIMA |
-| D2 | A qué pacientes priorizar para seguimiento de enfermedades crónicas | Director médico | Trimestral | Clasificación |
-| D3 | Dónde y para qué edad y sexo reforzar el servicio | Gerente de servicios | Trimestral | Agrupamiento |
+| D1 | Cuánto personal, camas y presupuesto asignar cada mes del próximo año | Gerente de operaciones clínicas | Anual, con revisión mensual | Prophet y ARIMA (comparados con una referencia estacional) |
+| D2 | A qué pacientes convocar al tamizaje cardiometabólico | Director médico | Trimestral | Árbol de decisión |
+| D3 | Qué campaña y servicio reforzar para cada tipo de paciente | Gerente de servicios | Semestral | k-means (4 segmentos) |
 
-_(La matriz completa, con KPI y fórmulas, está en el informe: `docs/`.)_
+_(La matriz completa, con KPI y fórmulas, está en el informe técnico: `docs/INF432_PF_GZ1_Informe.pdf`.)_
 
 ## Fuentes de datos
 
@@ -50,8 +50,8 @@ antes de cargar al DW (`data/00_preparar_datos.py`).
 data/        raw (origen), processed (fuentes anonimizadas listas para cargar)
 sql/         00_base_y_esquemas · 01_bronze · 02_silver · 03_gold · 04_consultas · ejecutar_todo.sql
 mineria/     notebooks de Prophet, ARIMA y los dos algoritmos adicionales
-powerbi/     informes (.pbix y .pdf)
-docs/        informe técnico, bitácora ETL y diapositivas
+powerbi/     informe de Power BI (.pbix y .pdf)
+docs/        informe técnico, bitácora ETL, diapositivas y diccionario de datos
 ```
 
 ## Cómo reconstruir todo
@@ -86,21 +86,41 @@ Ejecutar en SSMS, en orden:
 
 O todo junto: abrir `sql/ejecutar_todo.sql` con el **modo SQLCMD** activado.
 
-_(Plata, Oro, minería y Power BI se documentan aquí al terminar cada parte.)_
+### Paso 3. Plata y Oro
+
+Con la base ya creada, ejecutar en este orden (o `sql/ejecutar_todo.sql` en modo SQLCMD, que hace todo desde el paso 2):
+
+1. `sql/02_silver/01_ddl_silver.sql`, `02_proc_load_silver.sql`, luego `EXEC silver.load_silver;` y `03_validar_silver.sql`
+2. `sql/03_gold/01_ddl_gold.sql`, `02_proc_load_gold.sql`, luego `EXEC gold.load_gold;` y `03_validar_gold.sql`
+3. `sql/04_consultas/01_consultas_analiticas.sql` (siete consultas, C1 a C7)
+
+Cada carga escribe sus cifras en `ctl.etl_log` y las filas rechazadas en `ctl.rechazos`. La carga completa se puede repetir sin duplicar datos.
+
+### Paso 4. Minería de datos
+
+La minería **lee la capa Oro**, por lo que debe estar cargada antes. Ejecutar `sql/mineria/01_vistas_mineria.sql` y `02_tablas_resultados.sql`, luego los tres notebooks de `mineria/` (semilla 42; instalación con `pip install -r mineria/requirements.txt`) y por último `EXEC gold.load_mineria;` para guardar los resultados en Oro. Detalle en `mineria/README.md`.
+
+### Paso 5. Power BI
+
+Abrir `powerbi/INF432_PF_GZ1_Informes.pbix`, ajustar el servidor en *Transformar datos → Configuración de origen de datos* y actualizar. Se conecta solo a la capa Oro (siete páginas).
 
 ## Estado del proyecto
 
 - [x] Estructura, datos anonimizados y base con esquemas y control
 - [x] Capa Bronce
-- [x] Capa Plata
-- [ ] Capa Oro
-- [ ] Consultas analíticas
-- [ ] Minería de datos (Prophet, ARIMA y dos algoritmos)
-- [ ] Informes en Power BI
-- [ ] Informe técnico, bitácora ETL y diapositivas
+- [x] Capa Plata (Fernando)
+- [x] Capa Oro (Miguel)
+- [x] Consultas analíticas (trabajo conjunto)
+- [x] Minería de datos (Prophet, ARIMA, árbol de decisión y k-means)
+- [x] Informe de Power BI (trabajo conjunto)
+- [x] Informe técnico, bitácora ETL y diapositivas (trabajo conjunto)
 
 ## Declaración de uso de inteligencia artificial
 
 Se usó Claude (Anthropic) como asistente para generar el código base de los scripts, los
 notebooks y los borradores de documentos. Cada integrante revisa, ejecuta y debe poder
 explicar su parte. El detalle va en el anexo B del informe.
+
+## Limitaciones
+
+Datos sintéticos; el modelo tiene 3 hechos y 9 dimensiones; en la validación cruzada la referencia estacional supera a Prophet y a ARIMA (se reporta tal cual).
