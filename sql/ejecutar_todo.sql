@@ -10,7 +10,7 @@ Requisitos:
   - Los archivos de data/processed copiados a C:\sql\dwh_salud\data\
     (ver README.md, paso 1).
 
-Mientras se agregan las capas, este archivo se va ampliando.
+La minería y Power BI se ejecutan aparte (ver README.md, pasos 4 y 5).
 ===============================================================================
 */
 
