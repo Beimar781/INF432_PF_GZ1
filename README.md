@@ -56,7 +56,7 @@ docs/        informe técnico, bitácora ETL, diapositivas y diccionario de dato
 
 ## Cómo reconstruir todo
 
-**Requisitos:** SQL Server con SSMS (o VS Code con la extensión *SQL Server (mssql)*),
+**Requisitos:** **SQL Server 2022 o superior** (la dimensión de fechas usa `GENERATE_SERIES`, que no existe en versiones anteriores), con SSMS (o VS Code con la extensión *SQL Server (mssql)*),
 Python 3.10+ y Power BI Desktop.
 
 ### Paso 1. Copiar los archivos de datos
@@ -98,7 +98,24 @@ Cada carga escribe sus cifras en `ctl.etl_log` y las filas rechazadas en `ctl.re
 
 ### Paso 4. Minería de datos
 
-La minería **lee la capa Oro**, por lo que debe estar cargada antes. Ejecutar `sql/mineria/01_vistas_mineria.sql` y `02_tablas_resultados.sql`, luego los tres notebooks de `mineria/` (semilla 42; instalación con `pip install -r mineria/requirements.txt`) y por último `EXEC gold.load_mineria;` para guardar los resultados en Oro. Detalle en `mineria/README.md`.
+La minería **lee la capa Oro**, por lo que debe estar cargada antes (paso 3).
+
+1. En SSMS, ejecutar `sql/mineria/01_vistas_mineria.sql` y `sql/mineria/02_tablas_resultados.sql`.
+2. Ejecutar los tres notebooks de `mineria/` (semilla 42; instalación con `pip install -r mineria/requirements.txt`). Dejan sus resultados en `mineria/resultados/`. Detalle en `mineria/README.md`.
+3. Copiar los CSV de resultados a la ruta que lee SQL Server (`ruta_resultados` de `ctl.config`, por defecto `C:\sql\dwh_salud\resultados\`):
+
+```powershell
+New-Item -ItemType Directory -Force -Path "C:\sql\dwh_salud\resultados"
+Copy-Item "mineria\resultados\*.csv" "C:\sql\dwh_salud\resultados" -Force
+```
+
+4. En SSMS, ejecutar `sql/mineria/03_proc_load_mineria.sql` (crea el procedimiento) y luego:
+
+```sql
+EXEC gold.load_mineria;
+```
+
+5. Ejecutar `sql/mineria/04_validar_mineria.sql` para comprobar que los extractos coinciden con las vistas de Oro y que los resultados cargados cuadran.
 
 ### Paso 5. Power BI
 
